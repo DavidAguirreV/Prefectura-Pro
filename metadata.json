@@ -1,0 +1,6 @@
+{
+  "name": "Prefectura Pro",
+  "description": "Control de asistencia y puntualidad docente para el registro y cálculo de horas efectivas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
